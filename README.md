@@ -18,7 +18,7 @@
 ---
 
 ### 📂 Проекты в этом портфолио
-* 🔹 **[Автоматизация тестирования API — Mythos Sandbox (Olympus)](https://github.com)** — коллекция из 38 запросов в Postman для проверки REST API (E2E CRUD-сценарии, переменные окружения, JavaScript-тесты на Chai, Data-Driven тестирование из CSV и негативные кейсы).
+* 🔹 **[Автоматизация тестирования API — Mythos Sandbox (Olympus)](https://github.com/anastasiamvqa/olympus-api-testing)** — коллекция из 38 запросов в Postman для проверки REST API (E2E CRUD-сценарии, переменные окружения, JavaScript-тесты на Chai, Data-Driven тестирование из CSV и негативные кейсы).
 
 
 ---
